@@ -8,6 +8,10 @@ Orbiter is a Java-based simulation project that visualizes various physical mode
 - **Boules**: Visualizes balls attracted by farthest, repulsed by closest.
 - **Cercles**: Multiple circles in a viscous fluid attracted with a 1/d force.
 - **Turner**: Particles that exercise a force perpendicular to their distance.
+ 
+![](./images/gravity.png)
+![](./images/boules.png)
+![](./images/cercles.png)
 
 ## Requirements
 
